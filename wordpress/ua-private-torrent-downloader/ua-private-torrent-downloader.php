@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: UA Private Torrent Downloader
+ * Update URI: https://github.com/portallcomua/ua-private-torrent-downloader
  * Description: Особистий менеджер торрент-завантажень через окремий VPN-сервер.
  * Version: 1.0.0
  * Author: UA Tools
@@ -370,3 +371,5 @@ final class UAPTD {
 }
 
 new UAPTD();
+require_once __DIR__ . '/ua-repo-updater.php';
+new UA_Repo_Updater( __FILE__, 'portallcomua/ua-private-torrent-downloader', 'ua-private-torrent-downloader', '1.0.0', 'ua-private-torrent-downloader.zip', 'UA Private Torrent Downloader' );
